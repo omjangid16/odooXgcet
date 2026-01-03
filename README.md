@@ -1,16 +1,158 @@
-# React + Vite
+# Dayflow – Human Resource Management System (HRMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Dayflow** is a modern Human Resource Management System designed to simplify and streamline core HR operations such as employee management, attendance tracking, leave management, payroll viewing, and user profile handling.  
+The system focuses on usability, scalability, and clean UI to ensure smooth day-to-day HR workflows.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔐 **Authentication**
+  - User Login & Registration
+  - Secure authentication using Supabase
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🏠 **Dashboard**
+  - Centralized HR overview
+  - Easy navigation to all modules
 
-## Expanding the ESLint configuration
+- 👥 **Employee Management**
+  - View and manage employee records
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🕒 **Attendance Management**
+  - Track employee attendance
+  - View attendance history
+
+- 🌴 **Leave Management**
+  - Apply for leaves
+  - Track leave status
+
+- 💰 **Payroll**
+  - View payroll details
+
+- 👤 **Profile Management**
+  - View and update user profile
+
+- 🌐 **Landing Page**
+  - Clean and professional entry interface
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- React Router DOM
+- Lucide React (Icons)
+
+### Backend / Services
+- Supabase (Authentication & Database)
+
+### Tools
+- Node.js
+- npm
+- ESLint
+
+---
+
+## 📂 Project Structure
+
+```text
+Dayflow/
+├── src/
+│   ├── pages/
+│   │   ├── Landing.jsx
+│   │   ├── Login.jsx
+│   │   ├── Register.jsx
+│   │   ├── Dashboard.jsx
+│   │   ├── Employees.jsx
+│   │   ├── Attendance.jsx
+│   │   ├── Leaves.jsx
+│   │   ├── Payroll.jsx
+│   │   └── Profile.jsx
+│   ├── lib/
+│   │   └── supabaseClient.js
+│   ├── main.jsx
+│   └── index.css
+├── package.json
+├── eslint.config.js
+└── vite.config.js
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/omjangid16/odooxgcet.git
+cd Dayflow
+```
+
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Configure Environment Variables
+Create a `.env` file in the root directory:
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+---
+
+### 4️⃣ Run the Development Server
+```bash
+npm run dev
+```
+
+App will run at:
+```
+http://localhost:5173
+```
+
+---
+
+## 🧪 Available Scripts
+
+- `npm run dev` – Start development server
+- `npm run build` – Build for production
+- `npm run preview` – Preview production build
+- `npm run lint` – Run ESLint
+
+---
+
+## 🎯 Use Case
+
+- HR Management System
+- Hackathon Project
+- College / Academic Project
+- Portfolio Project
+
+---
+
+## 🚧 Future Enhancements
+
+- Role-based access control
+- Leave approval workflows
+- Automated payroll calculation
+- Attendance analytics
+- Cloud deployment
+
+---
+
+## 🤝 Contributor
+
+- **Om Jangid**
+- - **Harsh Singh**
+- - **Vansh Patel**
+
+---
+
+## 📄 License
+
+This project is developed for educational and hackathon purposes.
+
